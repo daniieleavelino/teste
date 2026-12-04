@@ -86,6 +86,19 @@ main {
   padding: 0.7rem 0;
 }
 
+.level-navigation {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: flex-end;
+}
+
+.level-navigation .btn {
+  font-size: 0.82rem;
+  padding: 0.5rem 0.7rem;
+}
+
 /* Link principal da marca com logo e identificaÃ§Ã£o */
 .brand {
   align-items: flex-start;
@@ -477,8 +490,90 @@ img.learning-card-image {
   margin-bottom: 1.5rem;
 }
 
+.learning-grid.activity-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 2rem;
+}
+
 .activity-card {
-  min-height: 150px;
+  justify-content: space-between;
+  min-height: 0;
+}
+
+.activity-grid .activity-card {
+  align-self: start;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  min-width: 0;
+  padding: 0.8rem;
+  width: 100%;
+}
+
+.activity-grid .activity-card > div {
+  min-width: 0;
+  width: 100%;
+}
+
+.activity-grid .activity-card h3 {
+  font-size: 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.activity-grid .activity-card p {
+  margin-bottom: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.activity-grid .activity-card .btn:not(.module-arrow) {
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+  text-align: center;
+  white-space: normal;
+}
+
+.material-list {
+  display: grid;
+  gap: 0;
+  list-style: none;
+  margin: 2rem auto 0;
+  max-width: 540px;
+  padding: 0;
+  width: 100%;
+}
+
+.material-list li {
+  align-items: center;
+  border-bottom: 1px solid rgba(31, 78, 95, 0.16);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0.45rem 0.25rem;
+}
+
+.material-list li p {
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.material-link {
+  color: #287f9e;
+  text-decoration-color: var(--accent-gold);
+  text-underline-offset: 0.2em;
+  transition: color 0.2s ease;
+}
+
+.material-link:visited {
+  color: #287f9e;
+}
+
+.material-link:hover,
+.material-link:focus-visible {
+  color: var(--accent-gold);
+}
+
+.material-link:active {
+  color: var(--text-main);
 }
 
 .genially-placeholder {
@@ -976,6 +1071,10 @@ textarea:focus {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .learning-grid.activity-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   /* ===== NAVBAR MOBILE ===== */
   .menu-toggle {
     display: inline-block;
@@ -1121,16 +1220,39 @@ textarea:focus {
 }
 
 @media (max-width: 560px) {
+  .level-page .nav-container {
+    flex-wrap: wrap;
+  }
+
+  .level-page .level-navigation {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
   .learning-grid {
     grid-template-columns: 1fr;
+  }
+
+  .material-list li {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.5rem;
   }
 
   .learning-grid.module-grid {
     grid-template-columns: 1fr;
   }
 
+  .learning-grid.activity-grid {
+    grid-template-columns: 1fr;
+  }
+
   .learning-main {
     padding-top: 7rem;
+  }
+
+  .level-page .learning-main {
+    padding-top: 9rem;
   }
 
   .genially-frame {

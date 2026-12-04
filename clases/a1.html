@@ -19,14 +19,18 @@
   <link rel="stylesheet" href="style-aulas.css">
   <link rel="icon" type="image/png" sizes="32x32" href="imagens-linq-aulas/favicon-32x32.png">
 </head>
-<body style="background: var(--bg-soft);">
+<body class="level-page" style="background: var(--bg-soft);">
   <header class="site-header" id="topo">
     <div class="container nav-container" style="align-items: center;">
       <a class="brand" href="inicio.html" aria-label="LinQ - Entorno de aprendizaje">
         <img src="../imagens/logo-header.webp" alt="" class="logo">
         <span class="brand-text"><img src="imagens-linq-aulas/linq-wordmark.svg" alt="LinQ" class="wordmark wordmark-header"><span class="brand-sub">MENTORIA LINGUÍSTICA</span></span>
       </a>
-      <nav aria-label="Navegación del entorno"><a href="inicio.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Todos los niveles</a></nav>
+      <nav class="level-navigation" aria-label="Navegación del entorno">
+        <a href="#actividades" class="btn btn-secondary">Actividades</a>
+        <a href="#material-complementario" class="btn btn-secondary">Material complementario</a>
+        <a href="inicio.html" class="btn btn-secondary">Todos los niveles</a>
+      </nav>
     </div>
   </header>
   <main id="main-content" class="learning-main">
@@ -37,14 +41,23 @@
       </div>
       <div class="learning-grid module-grid">
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/introducao-a1.webp" alt="Capa de la introducción al nivel A1"><div><p class="card-kicker">Introducción</p><h2>Abriendo Puertas con el Español Profesional</h2><p>Introducción al nivel A1.</p></div><a href="a1-introduccion.html" class="btn btn-primary module-arrow" aria-label="Acceder a la introducción del nivel A1"><svg aria-hidden="true" viewBox="0 0 32 24" focusable="false"><path d="M2 12h26M20 4l8 8-8 8"/></svg></a></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/modulo1-a1.webp" alt="Capa del módulo 1: Un Día en el Trabajo"><div><p class="card-kicker">Módulo 1</p><h2>Punto de Partida</h2><p>Presentación y primeros pasos en el español corporativo.</p></div><a href="a1-modulo1.html" class="btn btn-primary module-arrow" aria-label="Acceder al módulo 1: Un Día en el Trabajo"><svg aria-hidden="true" viewBox="0 0 32 24" focusable="false"><path d="M2 12h26M20 4l8 8-8 8"/></svg></a></article>
-        <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 2 del nivel A1"><div><p class="card-kicker">Módulo 2</p><h2>Módulo 2</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/modulo2-a1.webp" alt="Capa del módulo 2 del nivel A1"><div><p class="card-kicker">Módulo 2</p><h2>Un día en mi trabajo</h2><p>Comunicación escrita en el ámbito laboral.</p></div><a href="a1-modulo2.html" class="btn btn-primary module-arrow" aria-label="Acceder al módulo 1: Un Día en el Trabajo"><svg aria-hidden="true" viewBox="0 0 32 24" focusable="false"><path d="M2 12h26M20 4l8 8-8 8"/></svg></a></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 3 del nivel A1"><div><p class="card-kicker">Módulo 3</p><h2>Módulo 3</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 4 del nivel A1"><div><p class="card-kicker">Módulo 4</p><h2>Módulo 4</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 5 del nivel A1"><div><p class="card-kicker">Módulo 5</p><h2>Módulo 5</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 6 del nivel A1"><div><p class="card-kicker">Módulo 6</p><h2>Módulo 6</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 7 del nivel A1"><div><p class="card-kicker">Módulo 7</p><h2>Módulo 7</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 8 del nivel A1"><div><p class="card-kicker">Módulo 8</p><h2>Módulo 8</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
         <article class="card learning-card learning-card--cover"><img class="learning-card-image" src="imagens-linq-aulas/capas-modulos/placeholder.webp" alt="Capa del módulo 9 del nivel A1"><div><p class="card-kicker">Módulo 9</p><h2>Módulo 9</h2><p>El contenido de este módulo estará disponible próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
       </div>
     </section>
@@ -53,13 +66,34 @@
         <h2 id="actividades-title">Actividades del nivel A1</h2>
         <p class="lead">Practica el contenido de cada módulo.</p>
       </div>
-      <div class="learning-grid">
-        <article class="card learning-card activity-card"><div><h3>Los artículos</h3><p>Practica los artículos definidos e indefinidos en español.</p></div><a href="a1-atividade1.html" class="btn btn-primary">Acceder a la actividad</a></article>
-        <article class="card learning-card activity-card"><div><h3>Actividad 2</h3><p>Actividad del módulo 2 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
-        <article class="card learning-card activity-card"><div><h3>Actividad 3</h3><p>Actividad del módulo 3 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
-        <article class="card learning-card activity-card"><div><h3>Actividad 4</h3><p>Actividad del módulo 4 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
-        <article class="card learning-card activity-card"><div><h3>Actividad 5</h3><p>Actividad del módulo 5 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+      <div class="learning-grid activity-grid">
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 1</p><h3>Los artículos</h3><p>Practica los artículos definidos e indefinidos en español.</p></div><a href="a1-atividade1.html" class="btn btn-primary module-arrow" aria-label="Acceder a la actividad Los artículos"><svg aria-hidden="true" viewBox="0 0 32 24" focusable="false"><path d="M2 12h26M20 4l8 8-8 8"/></svg></a></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 2</p><h3>¿El o La?</h3><p>Practica los artículos "el" y "la".</p></div><a href="a1-atividade2.html" class="btn btn-primary module-arrow" aria-label="Acceder a la actividad ¿El o La?"><svg aria-hidden="true" viewBox="0 0 32 24" focusable="false"><path d="M2 12h26M20 4l8 8-8 8"/></svg></a></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 3</p><h3>Actividad 1</h3><p>Actividad del módulo 3 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 4</p><h3>Actividad 1</h3><p>Actividad del módulo 4 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 5</p><h3>Actividad 1</h3><p>Actividad del módulo 5 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 6</p><h3>Actividad 1</h3><p>Actividad del módulo 6 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 7</p><h3>Actividad 1</h3><p>Actividad del módulo 7 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 8</p><h3>Actividad 1</h3><p>Actividad del módulo 8 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
+
+        <article class="card learning-card activity-card"><div><p class="card-kicker">Módulo 9</p><h3>Actividad 1</h3><p>Actividad del módulo 9 — próximamente.</p></div><button class="btn btn-secondary" disabled>Próximamente</button></article>
       </div>
+    </section>
+    <section class="container learning-section" id="material-complementario" aria-labelledby="material-complementario-title">
+      <div class="learning-heading">
+        <h2 id="material-complementario-title">Material de Apoyo</h2>
+      </div>
+      <ul class="material-list">
+        <li><p><strong>Vocabulario Módulo 1</strong> - <a href="documentos-linq-aulas/A1/Listade_Profesiones.pdf" class="material-link" target="_blank" rel="noopener">Lista de Profesiones</a></p></li>
+        <li><p><strong>Vocabulario Módulo 2</strong> - <a href="documentos-linq-aulas/A1/Sustantivos_Heterogenericos.pdf" class="material-link" target="_blank" rel="noopener">Sustantivos Heterogenéricos</a></p></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer" role="contentinfo"><div class="container footer-inner"><p>© <span id="year"></span> <img src="imagens-linq-aulas/linq-wordmark.svg" alt="LinQ" class="wordmark wordmark-inline"> Mentoría Lingüística. Todos los derechos reservados | <a href="../privacidade.html">Política de privacidad</a></p></div></footer>
