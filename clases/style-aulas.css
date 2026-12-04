@@ -313,12 +313,30 @@ h2 {
   margin-top: 2rem;
 }
 
+.level-image-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.level-image-grid .level-image-link {
+  grid-column: span 2;
+}
+
+.level-image-grid .level-image-link:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.level-image-grid .level-image-link:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
 .learning-grid.module-grid {
   gap: 1rem;
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .module-grid .learning-card {
+  height: 23rem;
+  min-height: 0;
   padding: 1rem;
 }
 
@@ -329,6 +347,11 @@ h2 {
 
 .module-grid .learning-card p {
   font-size: 0.92rem;
+}
+
+.module-grid img.learning-card-image {
+  height: 9rem;
+  object-fit: cover;
 }
 
 .module-grid .learning-card > div:not(.learning-card-image) {
@@ -490,46 +513,98 @@ img.learning-card-image {
   margin-bottom: 1.5rem;
 }
 
-.learning-grid.activity-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin-top: 2rem;
+.module-resource-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 2rem auto 0;
+  max-width: 1200px;
 }
 
-.activity-card {
+.module-resource-card {
+  align-items: center;
+  color: inherit;
+  display: flex;
+  flex-direction: row;
+  gap: 0.6rem;
   justify-content: space-between;
-  min-height: 0;
+  min-height: 82px;
+  padding: 0.85rem;
+  text-decoration: none;
+  transition: box-shadow 150ms ease, transform 150ms ease;
 }
 
-.activity-grid .activity-card {
-  align-self: start;
-  aspect-ratio: 4 / 3;
-  height: auto;
-  min-width: 0;
-  padding: 0.8rem;
-  width: 100%;
+.module-resource-card h3 {
+  font-size: 0.95rem;
+  margin: 0;
 }
 
-.activity-grid .activity-card > div {
-  min-width: 0;
-  width: 100%;
+.module-resource-card .module-resource-arrow {
+  align-items: center;
+  flex: 0 0 auto;
+  background: linear-gradient(135deg, var(--accent-gold), var(--text-gold));
+  border-radius: 50%;
+  box-shadow: 0 6px 14px rgba(215, 154, 58, 0.2);
+  color: var(--white);
+  display: inline-flex;
+  height: 2.5rem;
+  justify-content: center;
+  width: 2.5rem;
 }
 
-.activity-grid .activity-card h3 {
-  font-size: 1.2rem;
-  overflow-wrap: anywhere;
+.module-resource-arrow svg {
+  fill: none;
+  height: 1.4rem;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  width: 1.8rem;
 }
 
-.activity-grid .activity-card p {
-  margin-bottom: 0.75rem;
-  overflow-wrap: anywhere;
+.module-resource-card:hover,
+.module-resource-card:focus-visible {
+  box-shadow: 0 9px 18px rgba(31, 78, 95, 0.14);
+  transform: translateY(-2px);
 }
 
-.activity-grid .activity-card .btn:not(.module-arrow) {
-  max-width: 100%;
-  min-width: 0;
-  padding: 0.5rem 0.75rem;
-  text-align: center;
-  white-space: normal;
+.module-resource-card:focus-visible {
+  outline: 3px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+.resource-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: decimal;
+  margin: 1.5rem 0 0;
+  min-height: 2rem;
+  padding-left: 1.5rem;
+}
+
+.module-resource-sections {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1000px;
+}
+
+.module-resource-sections > .card {
+  min-height: 220px;
+}
+
+.module-resource-sections > .card h2 {
+  font-size: 1.15rem;
+}
+
+.resource-list a {
+  color: #287f9e;
+  font-size: 0.85rem;
+  text-underline-offset: 0.2em;
+}
+
+.resource-empty {
+  margin: 1.5rem 0 0;
 }
 
 .material-list {
@@ -1067,11 +1142,25 @@ textarea:focus {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .level-image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .level-image-grid .level-image-link {
+    grid-column: auto;
+  }
+
+  .level-image-grid .level-image-link:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.625rem);
+  }
+
   .learning-grid.module-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .learning-grid.activity-grid {
+  .module-resource-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -1233,6 +1322,12 @@ textarea:focus {
     grid-template-columns: 1fr;
   }
 
+  .level-image-grid .level-image-link:last-child {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
+  }
+
   .material-list li {
     align-items: flex-start;
     flex-wrap: wrap;
@@ -1243,7 +1338,7 @@ textarea:focus {
     grid-template-columns: 1fr;
   }
 
-  .learning-grid.activity-grid {
+  .module-resource-grid {
     grid-template-columns: 1fr;
   }
 
