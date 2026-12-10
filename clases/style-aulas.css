@@ -27,9 +27,13 @@ html {
 body {
   background: var(--bg-main);
   color: var(--text-main);
+  display: flex;
+  flex-direction: column;
   font-family: 'Inter', sans-serif;
   line-height: 1.6;
   margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
   overflow-x: hidden;
 }
 
@@ -74,6 +78,7 @@ body {
 }
 
 main {
+  flex: 1 0 auto;
   padding-top: var(--header-height);
 }
 
@@ -376,8 +381,8 @@ h2 {
 .level-image-link img {
   aspect-ratio: 4 / 3;
   display: block;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   width: 100%;
 }
 
@@ -681,9 +686,18 @@ img.learning-card-image {
 }
 
 .learning-main {
-  min-height: calc(100vh - 7rem);
+  min-height: 0;
   padding-bottom: 4rem;
   padding-top: 8rem;
+}
+
+.activity-page .learning-main {
+  min-height: 0;
+}
+
+.site-footer {
+  flex-shrink: 0;
+  margin-top: auto;
 }
 
 /* Imagem institucional de apoio na seÃ§Ã£o de proposta */
@@ -1096,6 +1110,48 @@ textarea:focus {
   text-align: center;
 }
 
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-link {
+  color: var(--text-main);
+  font-weight: 500;
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: var(--accent-gold);
+  text-decoration: underline;
+}
+
+.footer-credit {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.footer-credit-link {
+  align-items: center;
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.footer-credit-link img {
+  display: block;
+  height: 1.1em;
+  width: auto;
+}
+
+.footer-credit-link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
 /* Nota de rodapÃ© sem margens */
 .footer-note {
   margin: 0;
@@ -1309,6 +1365,18 @@ textarea:focus {
 }
 
 @media (max-width: 560px) {
+  /* Mantém os cinco níveis no fluxo vertical em telas de celular. */
+  .learning-grid.level-image-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .learning-grid.level-image-grid .level-image-link,
+  .learning-grid.level-image-grid .level-image-link:last-child {
+    grid-column: 1;
+    justify-self: stretch;
+    width: 100%;
+  }
+
   .level-page .nav-container {
     flex-wrap: wrap;
   }
